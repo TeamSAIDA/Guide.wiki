@@ -1,5 +1,5 @@
 
-[Home](https://github.com/SamsungSDS-Contest/Guide/wiki)
+[Home](https://github.com/TeamSAIDA/Guide/wiki)
 + [스타크래프트란?](https://github.com/SamsungSDS-Contest/Guide/wiki/StarCraft)
 + 게임 설치 및 환경설정
   + [Starcraft 설치](https://github.com/SamsungSDS-Contest/Guide/wiki/Install-StarCraft)
