@@ -1,0 +1,5 @@
+== Index ==
+
+An auto-generated list of all* pages. (* All pages in the root directory of the Wiki.)
+
+<<toc / 2>>
