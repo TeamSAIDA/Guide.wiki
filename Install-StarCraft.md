@@ -14,7 +14,7 @@
 
 * StarCraft Install Package를 다운 받아 압축 해제합니다
 
-* 사외망 다운로드 URL : [StarCraft Install Package](https://drive.google.com/open?id=1qzbP7FAGAurj9XDHCGQNlqb5tmQPc18z)
+* 사외망 다운로드 URL : [StarCraft Install Package]
 
 **01.StarCraft Brood War 폴더에 있는 Installer.exe 파일을 실행 한 후 아래의 경로에 설치 합니다**
 
