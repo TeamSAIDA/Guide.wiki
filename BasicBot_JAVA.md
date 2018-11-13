@@ -1,6 +1,6 @@
 ## BasicBot 의 구조 살펴보기
 
-알고리즘 경진대회 제출용 봇 프로그램인 BasicBot 의 기본적인 구조를 살펴보겠습니다.
+BasicBot 의 기본적인 구조를 살펴보겠습니다.
 
 ## 개발 환경 설정
 
@@ -48,9 +48,6 @@ BasicBot 프로젝트를 구성하는 주요 파일들은 다음과 같습니다
 |CommandUtil.java|유닛에 대해 명령을 간편하게 내릴 수 있도록 함수들을 구현해놓았습니다|
 |Common.java|각종 유틸리티 함수들을 구현해놓았습니다|
 
-## BasicBot Documentation
-
-BasicBot 에 대한 상세한 내용은 BasicBot Documentation 웹사이트를 참고하세요 : [https://samsungsds-contest.github.io/Guide/](https://samsungsds-contest.github.io/Guide/)
 
 ## [다음글 : 전략봇 설치](./Install-StrategyBot)
 
