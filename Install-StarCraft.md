@@ -12,7 +12,7 @@
 
 * StarCraft 1.16.1 버전을 아래의 경로에 설치합니다. (현재 BWAPI가 해당 버전만 사용 가능)
    
-C:\StarCraft
+**C:\StarCraft**
 
 ## BWAPI 라이브러리 설치
 
