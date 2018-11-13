@@ -14,15 +14,9 @@
 
 ## 방법2. 압축파일을 다운받아 설치하기
 
-* 사외망 다운로드 URL : [https://github.com/TeamSAIDA/Guide/archive/master.zip](https://github.com/TeamSAIDA/Guide/archive/master.zip)
+* 다운로드 URL : [https://github.com/TeamSAIDA/Guide/archive/master.zip](https://github.com/TeamSAIDA/Guide/archive/master.zip)
 
-* 다운받은 압축파일을 개발 폴더(ex: C:\Algorithm2018) 에 압축 해제합니다
-
-## Version 관리
-
-* **2017-05-29 : v0.9 beta Release (프리뷰 및 오픈 테스트를 위해 공개)**
-
-* **2017-06-16 : v1.0 Release 예정 (실제 알고리즘 경진대회에서 사용)**
+* 다운받은 압축파일을 개발 폴더(ex: C:\BasicBot) 에 압축 해제합니다
 
 
 ## [다음글 : 개발 언어 선택](./Development-Language)
