@@ -49,7 +49,6 @@
       + [JAVA](https://github.com/TeamSAIDA/Guide/wiki/Zerg_Strategy_6DronZerglingBot_JAVA)
     + FastMutaliskBot
       + [JAVA](https://github.com/TeamSAIDA/Guide/wiki/Zerg_Strategy_FastMutaliskBot_JAVA)
-  + [17년 대회 상위봇](https://github.com/TeamSAIDA/Guide/wiki/RankerBots)
 + 참고사항
   + [사람vs봇 실행방법](https://github.com/TeamSAIDA/Guide/wiki/How-to-Human-vs-Bot)
   + [봇vs봇 실행방법](https://github.com/TeamSAIDA/Guide/wiki/How-to-Bot-vs-Bot)
