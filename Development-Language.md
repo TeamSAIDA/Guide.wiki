@@ -12,7 +12,7 @@
 
   * 봇 리스트 : [http://www.starcraftai.com/wiki/List_of_bots](http://www.starcraftai.com/wiki/List_of_bots)
 
-* 알고리즘 경진대회 준비 T/F 에서 제공하는 BasicBot 은 먼저 C++ 로 개발한 후 JAVA 언어로 컨버전 했기 때문에 실행 로직은 동일합니다
+* 제공하는 BasicBot 은 먼저 C++ 로 개발한 후 JAVA 언어로 컨버전 했기 때문에 실행 로직은 동일합니다
 
 * **C++ 과 JAVA 중 팀원들이 가장 익숙하게 사용하던 언어를 선택하는 것이 좋습니다**
 
