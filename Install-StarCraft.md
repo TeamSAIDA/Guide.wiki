@@ -4,29 +4,17 @@
 
 ## 스타크래프트 버전
 
-* 알고리즘 경진대회에서는 StarCraft : Broodwar 버전 1.16.1.1 을 사용합니다
+* StarCraft : Broodwar 버전 1.16.1.1 을 사용합니다
 
 * 스타크래프트를 아래 설명드리는 방법으로 설치하시길 바랍니다
 
-* 알고리즘 경진대회에서 사용하는 버전으로는 스타크래프트 정식 배틀넷 (battle.net) 접속이 불가능합니다
-
 ## 스타크래프트 게임 설치
 
-* StarCraft Install Package를 다운 받아 압축 해제합니다
-
-* 사외망 다운로드 URL : [StarCraft Install Package]
-
-**01.StarCraft Brood War 폴더에 있는 Installer.exe 파일을 실행 한 후 아래의 경로에 설치 합니다**
-
-    C:\StarCraft
-
-## 스타크래프트 1.16.1.1 패치 설치
-
-**01.StarCraft Brood War 폴더에 있는 BW-1161.exe 파일을 실행합니다**
+* StarCraft 1.16.1 버전을 아래의 경로에 설치합니다. (현재 BWAPI가 해당 버전만 사용 가능)
+   
+** C:\StarCraft **
 
 ## BWAPI 라이브러리 설치
-
-**02.BWAPI_412 폴더에 있는 BWAPI-4.1.2_Setup.exe 를 실행합니다**
 
 ## 추가 파일 설치
 
