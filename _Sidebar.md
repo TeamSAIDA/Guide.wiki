@@ -32,23 +32,6 @@
   + BasicBot의 구조
     + [JAVA](https://github.com/TeamSAIDA/Guide/wiki/BasicBot_JAVA)
     + [C++](https://github.com/TeamSAIDA/Guide/wiki/BasicBot_C)
-  + [전략봇 설치](https://github.com/TeamSAIDA/Guide/wiki/Install-StrategyBot)
-  + 프로토스 전략봇
-    + DarkTemplarRushBot
-      + [JAVA](https://github.com/TeamSAIDA/Guide/wiki/Protoss_Strategy_DarkTemplarRushBot_JAVA)
-      + [C++](https://github.com/TeamSAIDA/Guide/wiki/Protoss_Strategy_DarkTemplarRushBot_C)
-    + HardcoreZealotBot
-      + [JAVA](https://github.com/TeamSAIDA/Guide/wiki/Protoss_Strategy_HardcoreZealotBot_JAVA)
-  + 테란 전략봇
-    + FlameTerranBot
-      + [JAVA](https://github.com/TeamSAIDA/Guide/wiki/Terran_Strategy_FlameTerranBot_JAVA)
-    + FastWraithBot
-      + [JAVA](https://github.com/TeamSAIDA/Guide/wiki/Terran_Strategy_FastWraithBot_JAVA)
-  + 저그 전략봇
-    + 6DronZerglingBot
-      + [JAVA](https://github.com/TeamSAIDA/Guide/wiki/Zerg_Strategy_6DronZerglingBot_JAVA)
-    + FastMutaliskBot
-      + [JAVA](https://github.com/TeamSAIDA/Guide/wiki/Zerg_Strategy_FastMutaliskBot_JAVA)
 + 참고사항
   + [사람vs봇 실행방법](https://github.com/TeamSAIDA/Guide/wiki/How-to-Human-vs-Bot)
   + [봇vs봇 실행방법](https://github.com/TeamSAIDA/Guide/wiki/How-to-Bot-vs-Bot)
