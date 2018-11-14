@@ -45,10 +45,6 @@ BasicBot 프로젝트를 구성하는 주요 파일들은 다음과 같습니다
 |ConstructionPlaceFinder.cpp|건물을 건설할 장소를 찾는 함수들을 구현해놓았습니다|
 |CommandUtil.cpp|유닛에 대해 명령을 간편하게 내릴 수 있도록 함수들을 구현해놓았습니다|
 
-## BasicBot Documentation
-
-BasicBot 에 대한 상세한 내용은 BasicBot Documentation 웹사이트를 참고하세요 : [https://samsungsds-contest.github.io/Guide/](https://samsungsds-contest.github.io/Guide/)
-
 
 
 ## [다음글 : 전략봇 설치](./Install-StrategyBot)
