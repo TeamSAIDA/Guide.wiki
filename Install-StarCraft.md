@@ -20,7 +20,7 @@
 
 ## 추가 파일 설치
 
-* [배치 파일 다운로드](https://drive.google.com/open?id=1IHaOLbgG04Pv4cfgCZ2YxZUOEttu6on9)
+[배치 파일 다운로드](https://drive.google.com/open?id=1IHaOLbgG04Pv4cfgCZ2YxZUOEttu6on9)
 
 ** Copyfiles.bat.zip 파일을 압축해제 후 copyfiles.bat 을 실행합니다**
 
