@@ -22,7 +22,7 @@
 
 [배치 파일 다운로드](https://drive.google.com/open?id=1IHaOLbgG04Pv4cfgCZ2YxZUOEttu6on9)
 
-** Copyfiles.bat.zip 파일을 압축해제 후 copyfiles.bat 을 실행합니다**
+**Copyfiles.bat.zip 파일을 압축해제 후 copyfiles.bat 을 실행합니다**
 
 1. copyfiles.bat 파일은 다음과 같은 일을 수행합니다
 
