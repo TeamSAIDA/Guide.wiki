@@ -10,17 +10,19 @@
 
 ## 스타크래프트 게임 설치
 
-* StarCraft 1.16.1 버전을 아래의 경로에 설치합니다. (현재 BWAPI가 해당 버전만 사용 가능)
+* StarCraft 1.16.1 버전을 아래의 경로에 설치합니다. (현재 BWAPI가 해당 버전만 사용 가능) *
    
     **C:\StarCraft**
 
 ## BWAPI 라이브러리 설치
 
-* [BWAPI 4.1.2 Download](https://drive.google.com/open?id=1msphb9aG7zKgpm5lc5Wtex__6S40M1Yj)
+* BWAPI 4.1.2 버전 설치 *
 
 ## 추가 파일 설치
 
-**03.Copyfiles 폴더에 있는 Copyfiles.bat.zip 파일을 압축해제 후 copyfiles.bat 을 실행합니다**
+* [배치 파일 다운로드](https://drive.google.com/open?id=1IHaOLbgG04Pv4cfgCZ2YxZUOEttu6on9) *
+
+** Copyfiles.bat.zip 파일을 압축해제 후 copyfiles.bat 을 실행합니다**
 
 1. copyfiles.bat 파일은 다음과 같은 일을 수행합니다
 
