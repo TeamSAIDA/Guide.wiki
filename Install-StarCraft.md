@@ -18,7 +18,7 @@
 
 [BWAPI 4.1.2 버전 다운로드](https://github.com/bwapi/bwapi/releases)
 
-* 다운받은 BWAPU_412_Setup.exe 를 실행합니다.
+* 다운받은 BWAPI_412_Setup.exe 를 실행합니다.
 
 ## 추가 파일 설치
 
