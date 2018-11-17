@@ -16,6 +16,8 @@
 
 ## BWAPI 라이브러리 설치
 
+* [BWAPI 4.1.2 Download](https://drive.google.com/open?id=1msphb9aG7zKgpm5lc5Wtex__6S40M1Yj)
+
 ## 추가 파일 설치
 
 **03.Copyfiles 폴더에 있는 Copyfiles.bat.zip 파일을 압축해제 후 copyfiles.bat 을 실행합니다**
