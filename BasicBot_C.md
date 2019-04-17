@@ -47,6 +47,4 @@ BasicBot 프로젝트를 구성하는 주요 파일들은 다음과 같습니다
 
 
 
-## [다음글 : 전략봇 설치](./Install-StrategyBot)
-
 ## [첫화면 : Wiki Home](./home)
